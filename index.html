@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anuj Jandhyala | AI & Data Science Engineer</title>
+    <meta name="description" content="Portfolio of Anuj Jandhyala, AI & Data Science Engineer specializing in risk-aware agentic AI systems, RAG pipelines, LangGraph, and full-stack development.">
+    <!-- Google Fonts: Outfit (headings/body) and Space Mono (terminal) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Canvas for Neural Particles -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Header / Navigation -->
+    <header id="mainHeader">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <span class="logo-accent">&lt;</span>ANUJ<span class="logo-accent"> /&gt;</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#about" class="nav-item active">About</a>
+                <a href="#projects" class="nav-item">Projects</a>
+                <a href="#skills" class="nav-item">Skills</a>
+                <a href="#timeline" class="nav-item">Timeline</a>
+                <a href="#terminal-section" class="nav-item console-nav">AI Agent Console</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </nav>
+            <button class="mobile-nav-toggle" aria-label="Toggle Navigation" id="mobileNavToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <div class="badge-container">
+                <span class="hero-badge">AI &amp; RISK ENGINEER</span>
+            </div>
+            <h1 class="hero-title">
+                ANUJ <span class="gradient-text">JANDHYALA</span>
+            </h1>
+            <h2 class="hero-subtitle">
+                I build <span id="typingText"></span><span class="typing-cursor">|</span>
+            </h2>
+            <p class="hero-description">
+                Computer Science student at Mahindra École Centrale specializing in risk-aware agentic software. Bridging the gap between complex stacks like LangGraph and business value.
+            </p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">Explore Projects</a>
+                <a href="#terminal-section" class="btn btn-secondary">Launch AI Agent</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="glowing-circle circle-purple"></div>
+            <div class="glowing-circle circle-cyan"></div>
+            <!-- Decorative neural grid / mesh mockup -->
+            <div class="hero-graphic-container">
+                <div class="agent-status-card glass">
+                    <div class="status-header">
+                        <span class="status-dot pulsing"></span>
+                        <span class="status-text">ANUJ_AGENT_V1_ONLINE</span>
+                    </div>
+                    <div class="status-body">
+                        <div class="code-line"><span class="code-keyword">import</span> langgraph, fastapi, xgboost</div>
+                        <div class="code-line"><span class="code-comment"># Initializing risk analysis agent...</span></div>
+                        <div class="code-line">agent = LangGraphAgent(risk_aware=<span class="code-boolean">True</span>)</div>
+                        <div class="code-line">agent.evaluate(loans=<span class="code-number">150000</span>)</div>
+                        <div class="code-line output-line">&gt;&gt; Optimization: CACHING_ACTIVE [Haiku]</div>
+                        <div class="code-line output-line">&gt;&gt; Decision: CREDIT_RISK_AGENT_OK (98.4%)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about" aria-label="Scroll to About Section">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+            </a>
+        </div>
+    </section>
+
+    <!-- About & Mission Section -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">01. ABOUT ME</span>
+                <h2 class="section-title">The Engineering <span class="gradient-text">Thesis</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text-content">
+                    <h3 class="about-lead">
+                        I specialize in building intelligent, autonomous systems engineered for reliability, safety, and real business return on investment.
+                    </h3>
+                    <p class="about-paragraph">
+                        Currently a third-year Computer Science Engineering student at <strong>Mahindra École Centrale</strong>, I focus on the intersection of AI systems and risk-aware software development. My path is unique: I'm not just writing agentic workflows; I am an <strong>IRM Level 1 Global ERM Certified student</strong>. This means I analyze software architectures through the lens of enterprise risk, cost efficiency, and business scalability.
+                    </p>
+                    <p class="about-paragraph">
+                        In an era where LLM calls can get prohibitively expensive and unpredictable, I build robust architectures using tools like <strong>LangGraph</strong> and <strong>FastAPI</strong>. I leverage techniques like in-memory caching, token management, and RAG-based context compression to keep performance high and operational costs low.
+                    </p>
+                    <div class="about-vision">
+                        <h4>What I Am Pursuing:</h4>
+                        <div class="vision-card glass">
+                            <svg class="vision-icon" viewBox="0 0 24 24" width="24" height="24">
+                                <path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+                            </svg>
+                            <p><strong>Bridging Technology &amp; Risk:</strong> Transitioning agentic AI systems from academic toys into enterprise-grade, cost-optimized, and risk-managed business solutions that provide verifiable ROI.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-cards-container">
+                    <div class="core-pillar-card glass">
+                        <div class="pillar-icon-wrapper purple">
+                            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <h3>Agentic Systems</h3>
+                        <p>Designing workflows using LangGraph and LangChain that make systems self-correcting, stateful, and capable of complex multi-agent cooperation.</p>
+                    </div>
+                    <div class="core-pillar-card glass">
+                        <div class="pillar-icon-wrapper cyan">
+                            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                                <line x1="9" y1="3" x2="9" y2="21"/>
+                                <line x1="15" y1="3" x2="15" y2="21"/>
+                                <line x1="3" y1="9" x2="21" y2="9"/>
+                                <line x1="3" y1="15" x2="21" y2="15"/>
+                            </svg>
+                        </div>
+                        <h3>Enterprise Risk (ERM)</h3>
+                        <p>Certified in Enterprise Risk Management (IRM Level 1). Applying risk analysis matrices directly to AI decision boundaries and token budgets.</p>
+                    </div>
+                    <div class="core-pillar-card glass">
+                        <div class="pillar-icon-wrapper green">
+                            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                            </svg>
+                        </div>
+                        <h3>Performant Backend</h3>
+                        <p>Architecting low-latency, scalable APIs with FastAPI and Express, coupled with modern databases (PostgreSQL, Pinecone, Firebase).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-padding section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">02. PROJECTS</span>
+                <h2 class="section-title">Selected Engineering <span class="gradient-text">Artifacts</span></h2>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1: Credit Risk RAG Agent -->
+                <div class="project-card glass">
+                    <div class="project-card-header">
+                        <div class="project-folder">
+                            <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>
+                            </svg>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/AnujJandhyala12" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub Repository">
+                                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-card-body">
+                        <div class="project-date">April 2026 - May 2026</div>
+                        <h3 class="project-title">Credit Risk RAG Agent</h3>
+                        <p class="project-description">
+                            A production-grade agentic AI system for assessing credit risk. Evaluated on the Lending Club dataset containing 150,000+ loans. Implements self-correcting routing nodes to evaluate borrower viability, risk parameters, and financial ratios.
+                        </p>
+                        <div class="project-highlights">
+                            <ul>
+                                <li>Optimized LLM API costs via in-memory caching and Claude Haiku.</li>
+                                <li>Implemented RAG-based context compression to keep token budgets low.</li>
+                                <li>Utilized LangGraph for advanced stateful agent control flow and XGBoost for baseline tabular validation.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="project-card-footer">
+                        <div class="tech-tags">
+                            <span>LangGraph</span>
+                            <span>FastAPI</span>
+                            <span>RAG</span>
+                            <span>XGBoost</span>
+                            <span>Pinecone</span>
+                            <span>Claude Haiku</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: CampusConnect -->
+                <div class="project-card glass">
+                    <div class="project-card-header">
+                        <div class="project-folder">
+                            <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>
+                            </svg>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/AnujJandhyala12" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub Repository">
+                                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-card-body">
+                        <div class="project-date">Feb 2026 - April 2026</div>
+                        <h3 class="project-title">CampusConnect</h3>
+                        <p class="project-description">
+                            A real-time, context-aware full-stack web dashboard that connects university students and staff. It processes location data, schedule revisions, and announcements, rendering immediate updates through efficient state management.
+                        </p>
+                        <div class="project-highlights">
+                            <ul>
+                                <li>Developed with Express, PostgreSQL backend, and a React frontend.</li>
+                                <li>Enabled automated context switching and periodic background updates.</li>
+                                <li>Configured secure authentication and database synchronization via Firebase and Postman testing scripts.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="project-card-footer">
+                        <div class="tech-tags">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>Express</span>
+                            <span>PostgreSQL</span>
+                            <span>Firebase</span>
+                            <span>Railway</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Certifications Section -->
+    <section id="skills" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">03. CAPABILITIES</span>
+                <h2 class="section-title">Technical <span class="gradient-text">Architecture</span></h2>
+            </div>
+            
+            <div class="skills-wrapper">
+                <div class="skills-categories">
+                    <!-- AI Frameworks -->
+                    <div class="skill-category-card glass">
+                        <h3>AI &amp; RAG Systems</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>LangGraph (State &amp; Router Control)</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>LangChain (LCEL)</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>RAG (Context Compression &amp; Dense Retrieval)</span>
+                                    <span>88%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 88%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Claude AI (Haiku/Sonnet System Design)</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Backend / DB -->
+                    <div class="skill-category-card glass">
+                        <h3>Backend &amp; Databases</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>FastAPI &amp; REST APIs</span>
+                                    <span>88%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 88%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Pinecone &amp; FAISS (Vector DBs)</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 80%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Node.js / Express</span>
+                                    <span>82%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 82%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>PostgreSQL &amp; Firebase</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 80%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tools & DevOps -->
+                    <div class="skill-category-card glass">
+                        <h3>Tools &amp; Infrastructure</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Git &amp; Version Control</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Postman (API Testing)</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Railway &amp; Netlify (Cloud Deployment)</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 80%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications Panel -->
+                <div class="certifications-panel glass">
+                    <h3>Verified Credentials</h3>
+                    <div class="certs-grid">
+                        <div class="cert-item">
+                            <div class="cert-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                </svg>
+                            </div>
+                            <div class="cert-details">
+                                <h4>IRM Level 1 Global ERM</h4>
+                                <p>Institute of Risk Management, UK</p>
+                                <span class="cert-badge">Enterprise Risk Management</span>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <div class="cert-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                                </svg>
+                            </div>
+                            <div class="cert-details">
+                                <h4>Claude Code in Action</h4>
+                                <p>Anthropic Developer Ecosystem</p>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <div class="cert-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                    <polyline points="22 4 12 14.01 9 11.01"/>
+                                </svg>
+                            </div>
+                            <div class="cert-details">
+                                <h4>Claude 101</h4>
+                                <p>Anthropic Ecosystem Training</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Achievements Timeline Section -->
+    <section id="timeline" class="section-padding section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">04. HISTORY</span>
+                <h2 class="section-title">Education &amp; <span class="gradient-text">Milestones</span></h2>
+            </div>
+
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+                
+                <!-- B.Tech -->
+                <div class="timeline-item">
+                    <div class="timeline-dot purple-glow"></div>
+                    <div class="timeline-content glass">
+                        <div class="timeline-meta">
+                            <span class="timeline-date">Aug 2023 - Present</span>
+                            <span class="timeline-location">Hyderabad</span>
+                        </div>
+                        <h3>Bachelor of Technology (Computer Science)</h3>
+                        <h4 class="timeline-org">Mahindra École Centrale (Mahindra University)</h4>
+                        <p class="timeline-text">
+                            Focusing on algorithms, artificial intelligence pipelines, and data systems. Developing software with a core emphasis on system design patterns, concurrency, and risk mitigation models.
+                        </p>
+                        <div class="timeline-subdata">
+                            <strong>Relevant Coursework:</strong>
+                            <span class="course-tag">Design &amp; Analysis of Algorithms</span>
+                            <span class="course-tag">Big Data Analytics</span>
+                            <span class="course-tag">Reinforcement Learning</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DPS -->
+                <div class="timeline-item">
+                    <div class="timeline-dot cyan-glow"></div>
+                    <div class="timeline-content glass">
+                        <div class="timeline-meta">
+                            <span class="timeline-date">Completed May 2023</span>
+                            <span class="timeline-location">Hyderabad</span>
+                        </div>
+                        <h3>Intermediate (Senior Secondary School)</h3>
+                        <h4 class="timeline-org">Delhi Public School</h4>
+                        <p class="timeline-text">
+                            Achieved a score of <strong>82%</strong> overall. Actively engaged in student representation and leadership.
+                        </p>
+                        <div class="timeline-subdata">
+                            <strong>Leadership &amp; Achievements:</strong>
+                            <ul class="milestone-list">
+                                <li>Member of the Student Council</li>
+                                <li>Appointed as the school's Literary Prefect (2023)</li>
+                                <li>Placed third in the All India NIFT 2023 writing competition</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Interactive AI Agent Terminal -->
+    <section id="terminal-section" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">05. INTERACTIVE DEMO</span>
+                <h2 class="section-title">Anuj AI Agent <span class="gradient-text">Console</span></h2>
+                <p class="section-desc-light">Type commands in the console below to interact directly with the agent. Type <code>help</code> to list commands.</p>
+            </div>
+
+            <!-- Terminal Window -->
+            <div class="terminal-wrapper glass">
+                <div class="terminal-titlebar">
+                    <div class="terminal-window-buttons">
+                        <span class="win-btn close"></span>
+                        <span class="win-btn minimize"></span>
+                        <span class="win-btn maximize"></span>
+                    </div>
+                    <span class="terminal-title-text">anuj-agent@system:~</span>
+                    <span class="terminal-status-indicator">v1.0.0-online</span>
+                </div>
+                
+                <div class="terminal-body" id="terminalBody">
+                    <div class="terminal-output-container" id="terminalOutput">
+                        <div class="terminal-line text-info">Initializing Anuj-Agent-v1.0.0 node in secure sandbox...</div>
+                        <div class="terminal-line text-info">Connecting to Pinecone Vector Index [skills_and_history_idx]... Connected.</div>
+                        <div class="terminal-line text-info">Agent engine fully initialized. RAG state: ACTIVE.</div>
+                        <div class="terminal-line"><br></div>
+                        <div class="terminal-line text-welcome">Welcome to the portfolio CLI. To ask the AI Agent about Anuj's qualifications, type commands or choose queries below.</div>
+                        <div class="terminal-line">Type <span class="text-highlight">help</span> for a list of available CLI commands.</div>
+                        <div class="terminal-line"><br></div>
+                    </div>
+                    
+                    <div class="terminal-input-line">
+                        <span class="terminal-prompt">anuj-agent:~$</span>
+                        <input type="text" id="terminalInput" class="terminal-input-field" autofocus autocomplete="off" spellcheck="false" placeholder="Type a command...">
+                    </div>
+                </div>
+
+                <!-- Quick commands buttons for non-technical visitors -->
+                <div class="terminal-shortcuts">
+                    <span class="shortcut-label">Quick Queries:</span>
+                    <button class="shortcut-btn" data-cmd="about">about_anuj</button>
+                    <button class="shortcut-btn" data-cmd="skills">list_skills</button>
+                    <button class="shortcut-btn" data-cmd="projects">view_projects</button>
+                    <button class="shortcut-btn" data-cmd="certs">verify_certs</button>
+                    <button class="shortcut-btn" data-cmd="clear">clear_console</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">06. CONTACT</span>
+                <h2 class="section-title">Initiate <span class="gradient-text">Connection</span></h2>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info-panel glass">
+                    <h3>Let's collaborate</h3>
+                    <p class="contact-intro">
+                        Whether you are looking to build agentic workflows, deploy risk-aware backend architecture, or discuss enterprise AI pipelines—my door is always open.
+                    </p>
+                    
+                    <div class="contact-details-list">
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                    <polyline points="22,6 12,13 2,6"/>
+                                </svg>
+                            </div>
+                            <div class="contact-detail-text">
+                                <span>Email</span>
+                                <a href="mailto:jandhyalanuj@gmail.com">jandhyalanuj@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-detail-text">
+                                <span>Phone</span>
+                                <a href="tel:+919963961208">+91 9963961208</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </div>
+                            <div class="contact-detail-text">
+                                <span>Location</span>
+                                <p>NCC Urban Gardenia, Gachibowli Hyderabad, 500032</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-panel glass">
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" required placeholder="john@example.com">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" required placeholder="Project Collaboration">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" required placeholder="How can I help you build and secure your agentic workflow?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="submitBtn">Send Message</button>
+                    </form>
+                    <div id="formSuccess" class="form-feedback success-message hidden">
+                        Message sent successfully! Connecting with Anuj's inbox node...
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Anuj Jandhyala. All Rights Reserved.</p>
+            <div class="footer-socials">
+                <a href="https://github.com/AnujJandhyala12" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                    </svg>
+                </a>
+                <a href="mailto:jandhyalanuj@gmail.com" aria-label="Send Email">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                        <polyline points="22,6 12,13 2,6"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
